@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Website</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: #fff;
+    }
+
+    header {
+        background: rgba(255,255,255,0.05);
+        backdrop-filter: blur(10px);
+        padding: 25px;
+        text-align: center;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 32px;
+        color: #38bdf8;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    nav a {
+        color: #e2e8f0;
+        text-decoration: none;
+        padding: 8px 15px;
+        border-radius: 10px;
+        transition: 0.3s;
+        background: rgba(255,255,255,0.05);
+    }
+
+    nav a:hover {
+        background: #38bdf8;
+        color: #0f172a;
+    }
+
+    .container {
+        padding: 30px;
+        max-width: 900px;
+        margin: auto;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.05);
+        backdrop-filter: blur(10px);
+        padding: 20px;
+        margin: 15px 0;
+        border-radius: 15px;
+        border: 1px solid rgba(255,255,255,0.1);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        border-color: #38bdf8;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        margin-top: 20px;
+        background: rgba(255,255,255,0.05);
+        border-top: 1px solid rgba(255,255,255,0.1);
+        color: #94a3b8;
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>My Website</h1>
+    <p>Welcome to my modern site</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>My Information</h2>
+        <p>Name: Muhammad Essam</p>
+        <p>ID: 123904</p>
+    </div>
+
+    <div class="card">
+        <h2>Academic Information</h2>
+        <p>Dr: Eman Ashraf</p>
+        <p>Course: Computer Network</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 All Rights Reserved
+</footer>
+
+</body>
+</html>
